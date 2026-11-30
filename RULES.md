@@ -17,5 +17,3 @@ Antes de instalar qualquer dependência, componente ou ferramenta, mandar mensag
 ## Merge de PR
 
 Toda PR entra na branch padrão em **squash** com mensagem limpa (`gh pr merge N --squash --delete-branch --subject "<título> (#N)" --body "<nota e Closes>"`): um commit só por PR, sem merge commit e sem a lista de commits da branch.
-
-**Antes do merge, esperar a revisão do Codex** (`chatgpt-codex-connector[bot]`) no último commit da PR: CI verde não basta. Sem revisão, pedir com `@codex review`. Cada achado é corrigido ou respondido com o motivo, e a thread fica marcada como resolvida antes do merge.
