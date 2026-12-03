@@ -19,3 +19,7 @@ Antes de instalar qualquer dependência, componente ou ferramenta, mandar mensag
 Toda PR entra na branch padrão em **squash** com mensagem limpa (`gh pr merge N --squash --delete-branch --subject "<título> (#N)" --body "<nota e Closes>"`): um commit só por PR, sem merge commit e sem a lista de commits da branch.
 
 **O corpo da PR acompanha o trabalho**: a cada push, o corpo da PR é atualizado (`gh pr edit N --body-file`) com o que já foi feito e o que está em andamento. O texto da abertura não fica parado até o merge.
+
+## Branch permanente
+
+- **Branch permanente além da main** (ex.: `runner`, `revisor`): o `.claude/skill-dominios.json` dela leva `"herda_branch": "origin/main"` e só os domínios próprios; skill fica no mapa e nas pastas da main, sem instalar na branch. O mapa da main lista a branch em `outras_branches`.
