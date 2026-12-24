@@ -22,7 +22,7 @@ Toda PR entra na branch padrão em **squash** com mensagem limpa (`gh pr merge N
 
 **Mesma branch e mesmo assunto, mesma PR**: com uma PR aberta sobre o assunto, o conserto novo entra nela como commit, com a issue no `Closes` e o corpo atualizado. PR nova só para outro assunto ou outra branch de destino.
 
-**Cada PR tem acompanhamento próprio**: uma tarefa por PR, com o número no nome e presa ao último commit; push novo encerra essa tarefa e abre outra. Nunca acompanhar PRs em grupo.
+**Uma PR, um acompanhamento**: cada PR tem a própria tarefa de espera de revisão e CI, com o número no nome e presa ao último commit, e o próprio relato. Push novo encerra a tarefa e abre outra. Nunca juntar PRs numa tarefa, num laço ou numa mensagem de estado: o resultado de uma não espera o da outra.
 
 ## Branch permanente
 
