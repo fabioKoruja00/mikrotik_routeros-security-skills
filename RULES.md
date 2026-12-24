@@ -20,6 +20,8 @@ Toda PR entra na branch padrão em **squash** com mensagem limpa (`gh pr merge N
 
 **O corpo da PR acompanha o trabalho**: a cada push, o corpo da PR é atualizado (`gh pr edit N --body-file`) com o que já foi feito e o que está em andamento. O texto da abertura não fica parado até o merge.
 
+**Mesma branch e mesmo assunto, mesma PR**: com uma PR aberta sobre o assunto, o conserto novo entra nela como commit, com a issue no `Closes` e o corpo atualizado. PR nova só para outro assunto ou outra branch de destino.
+
 **Cada PR tem acompanhamento próprio**: uma tarefa por PR, com o número no nome e presa ao último commit; push novo encerra essa tarefa e abre outra. Nunca acompanhar PRs em grupo.
 
 ## Branch permanente
